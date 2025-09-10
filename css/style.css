@@ -1,0 +1,121 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+:root{
+    --main-bg-color:#2874f0;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+
+    background-color: var(--main-bg-color);
+   
+}
+
+li{
+   
+    list-style: none;
+   
+    color: white;
+    padding: 0 30px;
+   
+}
+.logo{
+    display: flex;
+   
+    align-items: center;
+
+   
+    
+    
+}
+.logo img{
+     padding: 0px 25px;
+     width: 94px;
+    
+}
+
+
+nav{
+    display: flex;
+    
+}
+
+
+ nav ul li a:hover {
+     color: white;
+     text-decoration: none;
+     font-weight: bolder;
+} 
+ul{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 59px;
+} 
+.search{
+    display: flex;
+    align-items: center;
+    width:45px;
+}
+.search input{
+    width:400px;
+    height: 23px;
+    border-radius: 5px;
+    margin: 0 100px;
+
+}
+.btn{
+  display: flex;
+  margin: 11px auto;
+  align-items: center;
+  width: 5vw;
+  height: 5vh;
+  align-items: center;
+  color: blue;
+  padding: 0 18px;
+  border-radius: 17px;
+  justify-content: center;
+  cursor: pointer;
+}
+.slides{
+   display: flex;
+   margin-top: 27px;
+   margin-left: 24px;
+   justify-content: center; 
+} 
+.slides img{
+    height: 57vh;
+    width: 86vw
+}
+
+
+.card h1{
+     font-family: "Roboto", sans-serif;
+}
+.card-item{
+display: inline-flex;
+flex-direction: column;
+margin: 14px 24px;
+justify-content: center;
+align-items: center;
+}
+.card2{
+    display: inline-flex;
+    flex-direction: column;
+}
+.lines p{
+  margin: 12px 35px;
+}
+
+
+
+
+footer{
+    background-color: var(--main-bg-color);
+    height: 44px;
+    color: white;
+    font-family: "Libertinus Sans", sans-serif;
+}
+
